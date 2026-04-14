@@ -1,0 +1,473 @@
+{
+    "matches": {
+        "1": {
+            "name": "CSK VS KKR",
+            "date": "2026-04-14",
+            "status": "upcoming",
+            "winner": null,
+            "teams": [
+                "CSK VS KKR"
+            ]
+        }
+    },
+    "bets": {
+        "7687078555_1": {
+            "user_id": "7687078555",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 10000,
+            "status": "active"
+        },
+        "7839961753_1": {
+            "user_id": "7839961753",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 500,
+            "status": "active"
+        },
+        "1315564307_1": {
+            "user_id": "1315564307",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 9898,
+            "status": "active"
+        },
+        "8586317524_1": {
+            "user_id": "8586317524",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 8898,
+            "status": "active"
+        },
+        "7438237111_1": {
+            "user_id": "7438237111",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 5000,
+            "status": "active"
+        },
+        "1833815182_1": {
+            "user_id": "1833815182",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 2000,
+            "status": "active"
+        },
+        "6523159044_1": {
+            "user_id": "6523159044",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 1050,
+            "status": "active"
+        },
+        "1628661675_1": {
+            "user_id": "1628661675",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 7000,
+            "status": "active"
+        },
+        "8704890996_1": {
+            "user_id": "8704890996",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 1000,
+            "status": "active"
+        },
+        "7239756972_1": {
+            "user_id": "7239756972",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 10000,
+            "status": "active"
+        },
+        "7691908436_1": {
+            "user_id": "7691908436",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 4000,
+            "status": "active"
+        },
+        "8252151662_1": {
+            "user_id": "8252151662",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 1000,
+            "status": "active"
+        },
+        "5485694421_1": {
+            "user_id": "5485694421",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 100,
+            "status": "active"
+        },
+        "2110863735_1": {
+            "user_id": "2110863735",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 2000,
+            "status": "active"
+        },
+        "7200052671_1": {
+            "user_id": "7200052671",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 9994,
+            "status": "active"
+        },
+        "7648065622_1": {
+            "user_id": "7648065622",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 1000,
+            "status": "active"
+        },
+        "7675503176_1": {
+            "user_id": "7675503176",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 2000,
+            "status": "active"
+        },
+        "1238451565_1": {
+            "user_id": "1238451565",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 2000,
+            "status": "active"
+        },
+        "967823059_1": {
+            "user_id": "967823059",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 1000,
+            "status": "active"
+        },
+        "880327196_1": {
+            "user_id": "880327196",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 10000,
+            "status": "active"
+        },
+        "6966073511_1": {
+            "user_id": "6966073511",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 1000,
+            "status": "active"
+        },
+        "902059593_1": {
+            "user_id": "902059593",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 1000,
+            "status": "active"
+        },
+        "1368911041_1": {
+            "user_id": "1368911041",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 10000,
+            "status": "active"
+        },
+        "1670933658_1": {
+            "user_id": "1670933658",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 5000,
+            "status": "active"
+        },
+        "7736620634_1": {
+            "user_id": "7736620634",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 10000,
+            "status": "active"
+        },
+        "5763406649_1": {
+            "user_id": "5763406649",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 1500,
+            "status": "active"
+        },
+        "8390348493_1": {
+            "user_id": "8390348493",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 1000,
+            "status": "active"
+        },
+        "7879993882_1": {
+            "user_id": "7879993882",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 3000,
+            "status": "active"
+        },
+        "1327838083_1": {
+            "user_id": "1327838083",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 7000,
+            "status": "active"
+        },
+        "6620360093_1": {
+            "user_id": "6620360093",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 10000,
+            "status": "active"
+        },
+        "1427723650_1": {
+            "user_id": "1427723650",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 4000,
+            "status": "active"
+        },
+        "6815680518_1": {
+            "user_id": "6815680518",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 300,
+            "status": "active"
+        },
+        "6224332712_1": {
+            "user_id": "6224332712",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 3000,
+            "status": "active"
+        },
+        "8538319068_1": {
+            "user_id": "8538319068",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 3000,
+            "status": "active"
+        },
+        "6843172230_1": {
+            "user_id": "6843172230",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 1080,
+            "status": "active"
+        },
+        "5487754707_1": {
+            "user_id": "5487754707",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 1000,
+            "status": "active"
+        },
+        "1608402038_1": {
+            "user_id": "1608402038",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 3000,
+            "status": "active"
+        },
+        "636081313_1": {
+            "user_id": "636081313",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 10,
+            "status": "active"
+        },
+        "8172898649_1": {
+            "user_id": "8172898649",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 4000,
+            "status": "active"
+        },
+        "5092941679_1": {
+            "user_id": "5092941679",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 19999,
+            "status": "active"
+        },
+        "8629455603_1": {
+            "user_id": "8629455603",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 10000,
+            "status": "active"
+        },
+        "8551787820_1": {
+            "user_id": "8551787820",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 10000,
+            "status": "active"
+        },
+        "7663690115_1": {
+            "user_id": "7663690115",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 9998,
+            "status": "active"
+        },
+        "8138366453_1": {
+            "user_id": "8138366453",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 1000,
+            "status": "active"
+        },
+        "1379214042_1": {
+            "user_id": "1379214042",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 500,
+            "status": "active"
+        },
+        "7701129755_1": {
+            "user_id": "7701129755",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 10000,
+            "status": "active"
+        },
+        "6236159357_1": {
+            "user_id": "6236159357",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 4000,
+            "status": "active"
+        },
+        "7044950966_1": {
+            "user_id": "7044950966",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 5000,
+            "status": "active"
+        },
+        "8455970293_1": {
+            "user_id": "8455970293",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 5000,
+            "status": "active"
+        },
+        "1248744070_1": {
+            "user_id": "1248744070",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 5000,
+            "status": "active"
+        },
+        "1114158410_1": {
+            "user_id": "1114158410",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 5000,
+            "status": "active"
+        },
+        "6659119416_1": {
+            "user_id": "6659119416",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 5000,
+            "status": "active"
+        },
+        "1278544134_1": {
+            "user_id": "1278544134",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "CSK",
+            "amount": 5000,
+            "status": "active"
+        },
+        "6148665855_1": {
+            "user_id": "6148665855",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 10000,
+            "status": "active"
+        },
+        "8495714759_1": {
+            "user_id": "8495714759",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 4000,
+            "status": "active"
+        },
+        "6265526043_1": {
+            "user_id": "6265526043",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 10000,
+            "status": "active"
+        },
+        "7547052885_1": {
+            "user_id": "7547052885",
+            "match_id": "1",
+            "match_name": "CSK VS KKR",
+            "team": "KKR",
+            "amount": 5000,
+            "status": "active"
+        }
+    },
+    "points": {},
+    "next_id": 2
+}
